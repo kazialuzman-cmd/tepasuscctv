@@ -1,0 +1,5 @@
+# robots.txt - allow semua
+User-agent: *
+Disallow:
+
+Sitemap: https://tepasuscctv.co.id/sitemap.xml
